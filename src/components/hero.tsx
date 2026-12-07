@@ -74,7 +74,7 @@ export default function Hero() {
             />
           </div>
           <div className="card absolute -bottom-5 -left-4 flex items-center gap-3 bg-elevated/90 px-4 py-3 backdrop-blur sm:-left-8">
-            <span className="font-display text-2xl font-semibold text-fg">4+</span>
+            <span className="font-display text-2xl font-semibold text-fg">6+</span>
             <span className="text-xs leading-tight text-muted">
               years shipping
               <br />
